@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_scientific_mode">Toggle scientific functions</string>
+    <string name="cd_theme_toggle">Switch color theme</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_reuse_expression">Reuse expression</string>
+    <string name="history_title">History Tape</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Equations you solve will appear here for quick reuse.</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="mode_standard">Standard</string>
+    <string name="mode_scientific">Scientific</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+    <string name="inv_label">INV</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+</resources>
